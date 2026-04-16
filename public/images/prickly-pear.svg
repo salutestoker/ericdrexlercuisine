@@ -1,0 +1,53 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="800" y1="0" x2="800" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#264733"/>
+      <stop offset="1" stop-color="#0B140E"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2F7B48"/>
+      <stop offset="1" stop-color="#154328"/>
+    </linearGradient>
+    <filter id="blur" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+
+  <g opacity="0.32" filter="url(#blur)">
+    <circle cx="300" cy="980" r="260" fill="#10281A"/>
+    <circle cx="1300" cy="1020" r="300" fill="#10281A"/>
+    <circle cx="800" cy="1180" r="380" fill="#09110C"/>
+  </g>
+
+  <g opacity="0.95">
+    <ellipse cx="245" cy="645" rx="140" ry="250" fill="url(#pad)" transform="rotate(-18 245 645)"/>
+    <ellipse cx="414" cy="560" rx="120" ry="220" fill="url(#pad)" transform="rotate(-12 414 560)"/>
+    <ellipse cx="605" cy="620" rx="156" ry="268" fill="url(#pad)" transform="rotate(8 605 620)"/>
+    <ellipse cx="824" cy="550" rx="138" ry="245" fill="url(#pad)" transform="rotate(12 824 550)"/>
+    <ellipse cx="1018" cy="660" rx="170" ry="300" fill="url(#pad)" transform="rotate(-10 1018 660)"/>
+    <ellipse cx="1236" cy="560" rx="132" ry="238" fill="url(#pad)" transform="rotate(15 1236 560)"/>
+    <ellipse cx="1390" cy="690" rx="146" ry="260" fill="url(#pad)" transform="rotate(9 1390 690)"/>
+
+    <ellipse cx="350" cy="900" rx="126" ry="230" fill="url(#pad)" transform="rotate(7 350 900)"/>
+    <ellipse cx="570" cy="880" rx="130" ry="250" fill="url(#pad)" transform="rotate(-9 570 880)"/>
+    <ellipse cx="810" cy="920" rx="160" ry="280" fill="url(#pad)" transform="rotate(9 810 920)"/>
+    <ellipse cx="1068" cy="930" rx="152" ry="268" fill="url(#pad)" transform="rotate(-11 1068 930)"/>
+    <ellipse cx="1280" cy="900" rx="136" ry="240" fill="url(#pad)" transform="rotate(10 1280 900)"/>
+  </g>
+
+  <g opacity="0.3" fill="#9EBB8A">
+    <circle cx="285" cy="590" r="8"/>
+    <circle cx="376" cy="520" r="7"/>
+    <circle cx="548" cy="640" r="8"/>
+    <circle cx="620" cy="560" r="7"/>
+    <circle cx="798" cy="650" r="9"/>
+    <circle cx="890" cy="560" r="7"/>
+    <circle cx="1025" cy="800" r="9"/>
+    <circle cx="1175" cy="650" r="7"/>
+    <circle cx="1310" cy="820" r="8"/>
+  </g>
+
+  <rect width="1600" height="1200" fill="#000" fill-opacity="0.28"/>
+</svg>
